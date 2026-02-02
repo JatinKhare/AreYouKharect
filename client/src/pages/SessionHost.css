@@ -1,0 +1,165 @@
+.session-host {
+  max-width: 100%;
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.session-header > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.session-header h1 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.question-navigation {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.question-nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.question-nav-header h3 {
+  font-size: 16px;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.question-navigation h3 {
+  font-size: 16px;
+  color: #2c3e50;
+  margin: 0 0 12px 0;
+}
+
+.question-nav-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.question-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid #e9ecef;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 13px;
+}
+
+.question-nav-item:hover {
+  border-color: #4a90e2;
+  background: #f8f9fa;
+}
+
+.question-nav-item.active {
+  border-color: #4a90e2;
+  background: #e3f2fd;
+  font-weight: 600;
+}
+
+.question-nav-item.asked {
+  border-color: #28a745;
+  background: #d4edda;
+}
+
+.nav-number {
+  font-weight: bold;
+  color: #4a90e2;
+  min-width: 20px;
+}
+
+.nav-preview {
+  color: #333;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.asked-badge {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.session-grid {
+  display: grid;
+  grid-template-columns: 75% 25%;
+  gap: 20px;
+  align-items: start;
+  min-height: calc(100vh - 250px);
+}
+
+.question-area {
+  width: 100%;
+}
+
+.scoreboard-area {
+  width: 100%;
+  position: sticky;
+  top: 20px;
+  max-height: calc(100vh - 40px);
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .session-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scoreboard-area {
+    position: static;
+  }
+
+  .session-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .header-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .question-nav-list {
+    flex-direction: column;
+  }
+
+  .question-nav-item {
+    width: 100%;
+  }
+
+  .nav-preview {
+    max-width: none;
+  }
+}

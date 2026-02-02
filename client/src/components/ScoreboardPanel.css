@@ -1,0 +1,217 @@
+.scoreboard-panel {
+  height: 100%;
+  max-height: calc(100vh - 40px);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+/* Custom scrollbar for scoreboard panel */
+.scoreboard-panel::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scoreboard-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.scoreboard-panel::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.scoreboard-panel::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.scoreboard-panel h2 {
+  font-size: 18px;
+  margin: 0 0 16px 0;
+  flex-shrink: 0;
+}
+
+.scoreboard-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.scoreboard-actions button {
+  width: 100%;
+}
+
+.players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+}
+
+.player-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+}
+
+.player-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+  flex: 1;
+}
+
+.player-score {
+  font-size: 32px;
+  font-weight: 700;
+  color: #4a90e2;
+  min-width: 60px;
+  text-align: right;
+  letter-spacing: -0.5px;
+}
+
+.score-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.score-buttons button {
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-custom {
+  grid-column: 3;
+}
+
+.custom-score-input {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+}
+
+.custom-score-input input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.custom-score-input button {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.score-history {
+  border-top: 1px solid #e9ecef;
+  padding-top: 16px;
+  flex-shrink: 0;
+}
+
+.score-history h3 {
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  flex-shrink: 0;
+}
+
+.events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.event-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.event-time {
+  color: #999;
+  font-size: 11px;
+}
+
+.event-player {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 13px;
+}
+
+.event-delta {
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 13px;
+  display: inline-block;
+}
+
+.event-delta.positive {
+  background: #d4edda;
+  color: #155724;
+}
+
+.event-delta.negative {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.event-reason {
+  color: #666;
+  font-style: italic;
+  font-size: 11px;
+}
+
+.event-question {
+  color: #666;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.empty-history {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .score-buttons {
+    flex-direction: column;
+  }
+
+  .score-buttons button {
+    width: 100%;
+  }
+
+  .custom-score {
+    width: 100%;
+  }
+
+  .custom-score input {
+    flex: 1;
+  }
+}
